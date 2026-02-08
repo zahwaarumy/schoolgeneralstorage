@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Locker.ID - Titip & Pinjam Barang Aman</title>
+    <!-- Menghubungkan ke file CSS eksternal -->
+    <link rel="stylesheet" href="landingpage.css">
+    <!-- Mengimpor font Poppins dari Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Menghubungkan ke Font Awesome untuk ikon -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Menghubungkan ke file JavaScript -->
+    <script src="landingpage.js" defer></script>
+</head>
+<body>
+    <!-- Navbar Section -->
+    <header class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <!-- Logo di kiri -->
+                <a href="#" class="logo">Locker.ID</a>
+                
+                <!-- Menu navigasi di kanan -->
+                <nav class="nav-menu">
+                    <ul>
+                        <li><a href="#home" class="nav-link active">Home</a></li>
+                        <li><a href="#about" class="nav-link">About</a></li>
+                        <li><a href="#contact" class="nav-link">Contact</a></li>
+                        <li><a href="#" class="nav-link login-btn">Login</a></li>
+                    </ul>
+                </nav>
+                
+                <!-- Tombol menu untuk mobile -->
+                <button class="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <main>
+        <section class="hero" id="home">
+            <div class="container">
+                <div class="hero-content">
+                    <!-- Teks hero di kiri -->
+                    <div class="hero-text">
+                        <h1 class="hero-title">HELLO & WELCOME</h1>
+                        <p class="hero-description">
+                            Titip dan pinjam barang jadi lebih mudah dan cepat! Aplikasi ini adalah solusi yang aman dan terpercaya untuk penitipan serta peminjaman barang. Dengan sistem keamanan yang terjamin, kamu bisa menyimpan dan meminjam barang tanpa ribet. Yuk, buat akun atau masuk ke website ini sekarang!
+                        </p>
+                        
+                        <!-- Tombol aksi -->
+                        <div class="hero-buttons">
+                            <a href="#" class="btn btn-primary" id="pinjam-btn">
+                                <i class="fas fa-box-open"></i> Pinjam Barang
+                            </a>
+                            <a href="#" class="btn btn-secondary" id="simpan-btn">
+                                <i class="fas fa-lock"></i> Simpan Barang
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <!-- Gambar hero di kanan -->
+                    <div class="hero-image">
+                        <div class="image-card">
+                            <img src="https://images.unsplash.com/photo-1551524165-6b6e5a6166f3?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="Locker penyimpanan barang modern">
+                            <div class="image-overlay">
+                                <p>Aman & Terpercaya</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about" id="about">
+            <div class="container">
+                <h2 class="section-title">Tentang Locker.ID</h2>
+                <div class="about-content">
+                    <div class="about-item">
+                        <i class="fas fa-shield-alt"></i>
+                        <h3>Aman Terjamin</h3>
+                        <p>Sistem keamanan berlapis dengan teknologi terkini untuk menjaga barang Anda tetap aman.</p>
+                    </div>
+                    <div class="about-item">
+                        <i class="fas fa-bolt"></i>
+                        <h3>Cepat & Mudah</h3>
+                        <p>Proses penitipan dan peminjaman barang hanya dalam hitungan menit.</p>
+                    </div>
+                    <div class="about-item">
+                        <i class="fas fa-handshake"></i>
+                        <h3>Terpercaya</h3>
+                        <p>Sudah digunakan oleh ribuan orang dengan rating kepuasan 4.9/5.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact" id="contact">
+            <div class="container">
+                <h2 class="section-title">Hubungi Kami</h2>
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <p><i class="fas fa-envelope"></i> info@locker.id</p>
+                        <p><i class="fas fa-phone"></i> (+62) 1234-5678</p>
+                        <p><i class="fas fa-map-marker-alt"></i> Bandung, Indonesia</p>
+                    </div>
+                    <form class="contact-form">
+                        <input type="text" placeholder="Nama Anda" required>
+                        <input type="email" placeholder="Email Anda" required>
+                        <textarea placeholder="Pesan Anda" rows="4" required></textarea>
+                        <button type="submit" class="btn btn-primary">Kirim Pesan</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer dengan media sosial -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <!-- Copyright -->
+                <div class="copyright">
+                    <p>&copy; 2023 Locker.ID. All rights reserved.</p>
+                </div>
+                
+                <!-- Media sosial di kiri bawah -->
+                <div class="social-media">
+                    <a href="#" class="social-link" aria-label="YouTube">
+                        <i class="fab fa-youtube"></i>
+                    </a>
+                    <a href="#" class="social-link" aria-label="Instagram">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="#" class="social-link" aria-label="TikTok">
+                        <i class="fab fa-tiktok"></i>
+                    </a>
+                    <a href="#" class="social-link" aria-label="Twitter/X">
+                        <i class="fab fa-x-twitter"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

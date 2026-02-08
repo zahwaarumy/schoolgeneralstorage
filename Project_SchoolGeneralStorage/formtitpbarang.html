@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Titip Barang</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="formtitipbarang.css">
+</head>
+<body>
+    <!-- Header dengan tombol menu (kiri) dan back (kanan) -->
+    <header class="header">
+        <div class="header-content">
+            <button class="menu-btn" id="menuBtn">
+                <i class="fas fa-bars"></i>
+                Menu
+            </button>
+            
+            <div class="header-title">
+                <h1>Form Titip Barang</h1>
+                <p>Ajukan penitipan barang dengan mudah</p>
+            </div>
+            
+            <button class="back-btn" id="backBtn">
+                Back
+                <i class="fas fa-arrow-right"></i>
+            </button>
+        </div>
+    </header>
+    
+    <!-- Main Content -->
+    <main class="container">
+        <div class="form-container">
+            <h2 class="form-title">Form Titip Barang</h2>
+            
+            <form id="titipBarangForm">
+                <div class="form-section">
+                    <label class="form-label required" for="namaPenitip">Nama Penitip</label>
+                    <input type="text" id="namaPenitip" class="form-input placeholder-text" value="Masukkan Nama">
+                </div>
+                
+                <div class="form-section">
+                    <label class="form-label required" for="namaBarang">Nama Barang</label>
+                    <input type="text" id="namaBarang" class="form-input placeholder-text" value="Masukkan Nama Barang">
+                </div>
+                
+                <div class="form-section">
+                    <label class="form-label required" for="tanggalTitip">Tanggal Titip</label>
+                    <div class="date-inputs">
+                        <input type="text" id="tanggal" class="form-input date-input placeholder-text" value="DD" maxlength="2">
+                        <div class="date-separator">/</div>
+                        <input type="text" id="bulan" class="form-input date-input placeholder-text" value="MM" maxlength="2">
+                        <div class="date-separator">/</div>
+                        <input type="text" id="tahun" class="form-input date-input placeholder-text" value="YYYY" maxlength="4">
+                    </div>
+                </div>
+                
+                <div class="form-section">
+                    <label class="form-label required" for="jumlah">Jumlah</label>
+                    <input type="number" id="jumlah" class="form-input placeholder-text" value="Masukkan Jumlah Barang">
+                </div>
+                
+                <div class="form-section">
+                    <label class="form-label required" for="kategori">Kategori</label>
+                    <select id="kategori" class="form-select placeholder-text">
+                        <option value="" disabled selected>Pilih Kategori</option>
+                        <option value="elektronik">Elektronik</option>
+                        <option value="pakaian">Pakaian</option>
+                        <option value="dokumen">Dokumen</option>
+                        <option value="perhiasan">Perhiasan</option>
+                        <option value="olahraga">Olahraga</option>
+                        <option value="lainnya">Lainnya</option>
+                    </select>
+                </div>
+                
+                <div class="divider"></div>
+                
+                <div class="upload-section" id="uploadArea">
+                    <div class="upload-icon">
+                        <i class="fas fa-cloud-upload-alt"></i>
+                    </div>
+                    <div class="upload-text">Upload Foto</div>
+                    <div class="upload-subtext">Klik atau seret file ke sini</div>
+                    <input type="file" id="fileInput" accept="image/*" style="display: none;">
+                </div>
+                
+                <button type="submit" class="submit-btn">
+                    <i class="fas fa-paper-plane" style="margin-right: 8px;"></i>
+                    Ajukan Penitipan
+                </button>
+            </form>
+        </div>
+        
+        <div class="footer">
+            <p>Pastikan data yang dimasukkan sudah benar sebelum mengajukan penitipan</p>
+        </div>
+    </main>
+    
+    <!-- Menu Overlay -->
+    <div class="menu-overlay" id="menuOverlay">
+        <div class="menu-content">
+            <div class="menu-header">
+                <div class="menu-title">Menu</div>
+                <button class="close-menu" id="closeMenu">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            
+            <div class="menu-item" id="menuHome">
+                <i class="fas fa-home"></i>
+                <span>Beranda</span>
+            </div>
+            
+            <div class="menu-item" id="menuHistory">
+                <i class="fas fa-history"></i>
+                <span>Riwayat Titip</span>
+            </div>
+            
+            <div class="menu-item" id="menuItems">
+                <i class="fas fa-box"></i>
+                <span>Barang Saya</span>
+            </div>
+            
+            <div class="menu-item" id="menuProfile">
+                <i class="fas fa-user"></i>
+                <span>Profil Saya</span>
+            </div>
+            
+            <div class="menu-item" id="menuSettings">
+                <i class="fas fa-cog"></i>
+                <span>Pengaturan</span>
+            </div>
+            
+            <div class="menu-item" id="menuHelp">
+                <i class="fas fa-question-circle"></i>
+                <span>Bantuan</span>
+            </div>
+            
+            <div class="menu-item" id="menuLogout">
+                <i class="fas fa-sign-out-alt"></i>
+                <span>Keluar</span>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

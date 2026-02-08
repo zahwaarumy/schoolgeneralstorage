@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Katalog Barang</title>
+  <link rel="stylesheet" href="katalog_siswa.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<div class="header">
+  <div class="menu">☰ Menu</div>
+  <h1>KATALOG BARANG</h1>
+  <input type="text" placeholder="Search....">
+</div>
+
+<!-- KATALOG -->
+<div class="container">
+
+  <!-- CARD 1 -->
+  <div class="card">
+    <img src="https://cdn-icons-png.flaticon.com/512/1048/1048953.png">
+    <h2>STOP KONTAK</h2>
+    <p>STOK : <span id="stok1">5</span> TERSEDIA</p>
+
+    <div class="counter">
+      <button onclick="kurang(1)">-</button>
+      <span id="jumlah1">0</span>
+      <button onclick="tambah(1)">+</button>
+    </div>
+  </div>
+
+  <!-- CARD 2 -->
+  <div class="card">
+    <img src="https://cdn-icons-png.flaticon.com/512/727/727269.png">
+    <h2>SPIKER</h2>
+    <p>STOK : <span id="stok2">5</span> TERSEDIA</p>
+
+    <div class="counter">
+      <button onclick="kurang(2)">-</button>
+      <span id="jumlah2">0</span>
+      <button onclick="tambah(2)">+</button>
+    </div>
+  </div>
+
+  <!-- CARD 3 -->
+  <div class="card">
+    <img src="https://cdn-icons-png.flaticon.com/512/2920/2920349.png">
+    <h2>PROYEKTOR</h2>
+    <p>STOK : <span id="stok3">5</span> TERSEDIA</p>
+
+    <div class="counter">
+      <button onclick="kurang(3)">-</button>
+      <span id="jumlah3">0</span>
+      <button onclick="tambah(3)">+</button>
+    </div>
+  </div>
+
+  <!-- CARD 4 -->
+  <div class="card">
+    <img src="https://cdn-icons-png.flaticon.com/512/5977/5977575.png">
+    <h2>LAPTOP</h2>
+    <p>STOK : <span id="stok4">5</span> TERSEDIA</p>
+
+    <div class="counter">
+      <button onclick="kurang(4)">-</button>
+      <span id="jumlah4">0</span>
+      <button onclick="tambah(4)">+</button>
+    </div>
+  </div>
+
+</div>
+
+<!-- BUTTON BAWAH -->
+<div class="footer">
+  <button class="pinjam">PINJAM BARANG ?</button>
+  <button class="back">← BACK</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
